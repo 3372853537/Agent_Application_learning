@@ -281,12 +281,31 @@ git log --oneline -5
 不查资料，口头回答：
 
 1. `=` 在 Python 中表示什么？
-2. `"12"` 和 `12` 有什么区别？
+    赋予的含义
+2. `"12"` 和 `12` 有什么区别？  
+
 3. `input()` 返回什么类型？
+    str类型
 4. 为什么 `int(input())` 可能报错？
+
 5. f-string 解决了什么问题？
+    可以让数据放在print中
 6. 为什么不同 Python 项目要使用独立虚拟环境？
+    因为为了防止各个包的版本混乱
 7. `git add` 和 `git commit` 分别做什么？
+    git add 是把文件加入暂存区，git commit 是把暂存区的内容提交到本地仓库。
+    git push是更新github，git pull是更新本地仓库。
+    git init是初始化仓库，git clone是克隆仓库git clone "仓库地址"。
+    git status是查看状态，git log是查看提交记录，git diff是查看修改内容，git reset是撤销修改，git checkout是切换分支。
+    git diff --staged是查看暂存区和上次提交的差异，git diff --cached是查看暂存区和工作区的差异。
+    git branch是查看分支，git merge是合并分支，git rebase是变基，git stash是暂存修改，git tag是打标签，git switch是选择分支
+    最常见的指令：
+                git status
+                git diff
+                git add "文件名"
+                git commit -m "说明"
+                git pull
+                git push
 
 如果有 5 题以上能清楚回答，即可进入 Day 2。
 
