@@ -1,6 +1,6 @@
 """Day 1 的第一个 Python 程序。"""
 
-name: str = "请改成你的名字"
+name: str = "张露德"
 goal: str = "三个月后应聘大模型 Agent 开发实习"
 hours_per_day: float = 5.0
 days_per_week: int = 6

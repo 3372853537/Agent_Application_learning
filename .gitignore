@@ -7,3 +7,7 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 
+# Day 4 运行时生成的练习和任务数据
+week01/day04/data/*.json
+week01/day04/data/*.txt
+!week01/day04/data/.gitkeep

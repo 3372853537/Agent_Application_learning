@@ -306,6 +306,7 @@ git log --oneline -5
                 git commit -m "说明"
                 git pull
                 git push
+    q是退出
 
 如果有 5 题以上能清楚回答，即可进入 Day 2。
 

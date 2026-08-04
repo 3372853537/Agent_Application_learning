@@ -72,8 +72,9 @@ for score in scores:
     if score >= 60:
         numbers+=1
 # TODO：使用循环计算总分，并用总分 / len(scores) 得到平均分
+total=0
 for score in scores:
-    total = sum(scores)
+    total+=score
 average = total / len(scores)
 
 # TODO：输出通过数量和平均分
